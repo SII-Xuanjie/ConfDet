@@ -9,14 +9,14 @@ Built with Qwen.
 
 [GitHub organization](https://github.com/sii-research) ·
 [Hugging Face organization](https://huggingface.co/sii-research) ·
-[Model weights](https://huggingface.co/sii-research/ConfDet)
+[Model weights](https://huggingface.co/SII-Xuanjie/ConfDet)
 
 ConfDet builds on Rex-Omni to learn explicit detection confidence through
 confidence-token supervised fine-tuning (SFT), GRPO with detection and separation
 rewards, and condition-aware post-hoc calibration. This repository contains the
-training, inference, evaluation, and calibration implementation for the manuscript
-*ConfDet: Learning Reliable Confidence for MLLM-based Detection*, submitted to
-NeurIPS 2026.
+training, inference, evaluation, and calibration implementation for the paper
+*ConfDet: Learning Reliable Confidence for MLLM-based Detection*, accepted at
+**NeurIPS 2026**.
 
 ## Installation
 
