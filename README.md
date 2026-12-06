@@ -51,7 +51,7 @@ Set `MODEL_PATH` to the downloaded model directory or its Hugging Face repositor
 ID after publication. Set `IMAGE_PATH` to an input image.
 
 ```bash
-export MODEL_PATH=checkpoints/confdet-grpo
+export MODEL_PATH=checkpoints/ConfDet
 export IMAGE_PATH=images/example.jpg
 python - <<'PY'
 import os
@@ -138,7 +138,7 @@ The batch inference pipeline uses vLLM:
 ```bash
 python -m pip install vllm==0.9.1
 python evaluation/run_target_format_eval_pipeline.py \
-  --model-path checkpoints/confdet-grpo \
+  --model-path checkpoints/ConfDet \
   --input-jsonl data/eval.jsonl --dataset-name COCO \
   --output-dir eval_runs/coco --image-root-dir data/images \
   --strict-unique-basenames
@@ -162,8 +162,8 @@ inference checkpoint:
 
 ```bash
 python tools/export_hf_model.py "$GRPO_CHECKPOINT/actor/huggingface" \
-  checkpoints/confdet-grpo
-python finetuning/tools/verify_ckpt.py checkpoints/confdet-grpo
+  checkpoints/ConfDet
+python finetuning/tools/verify_ckpt.py checkpoints/ConfDet
 ```
 
 Set `GRPO_CHECKPOINT` to the selected training checkpoint directory. The source
@@ -177,7 +177,7 @@ clean configuration and tokenizer files. Never edit a hard-linked weight in plac
 
 ```bash
 python -m unittest discover -s tests -v
-python tests/test_training.py --checkpoint checkpoints/confdet-grpo
+python tests/test_training.py --checkpoint checkpoints/ConfDet
 ```
 
 ## License and attribution

@@ -55,8 +55,8 @@ separately.
 
 ```bash
 python -m unittest discover -s tests -v
-python tests/test_training.py --checkpoint checkpoints/confdet-grpo
-python finetuning/tools/verify_ckpt.py checkpoints/confdet-grpo
+python tests/test_training.py --checkpoint checkpoints/ConfDet
+python finetuning/tools/verify_ckpt.py checkpoints/ConfDet
 ```
 
 The tests cover token-ID preservation, confidence scaling, reward boundary cases,

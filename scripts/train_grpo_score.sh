@@ -9,7 +9,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 : "${ANN_LINEIDX:?Set ANN_LINEIDX to the annotation lineidx file.}"
 
 OUTPUT_DIR="${OUTPUT_DIR:-work_dirs/grpo_score}"
-EXP_NAME="${EXP_NAME:-confdet_grpo_score}"
+EXP_NAME="${EXP_NAME:-ConfDet}"
 
 export PYTHONUNBUFFERED=1
 export RAY_ADDRESS="${RAY_ADDRESS:-}"

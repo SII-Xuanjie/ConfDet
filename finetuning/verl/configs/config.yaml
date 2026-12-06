@@ -76,7 +76,7 @@ trainer:
   total_epochs: 1
   max_steps: null
   project_name: confdet
-  experiment_name: confdet_grpo_score
+  experiment_name: ConfDet
   logger: ["console"]
   nnodes: 1
   n_gpus_per_node: 8
