@@ -1,0 +1,11 @@
+torch==2.7.0
+torchvision==0.22.0
+transformers==4.51.3
+tokenizers==0.21.4
+accelerate==1.10.1
+numpy==1.26.4
+Pillow==10.4.0
+pydantic==2.10.6
+qwen_vl_utils==0.0.14
+safetensors>=0.4.3
+tqdm

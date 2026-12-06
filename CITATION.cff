@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the ConfDet manuscript when using this research software."
+title: "ConfDet: Learning Reliable Confidence for MLLM-based Detection"
+type: software
+authors:
+  - name: "Shanghai Innovation Institute"
+abstract: "Confidence-token SFT, detection and separation rewards, and condition-aware calibration for multimodal object detection."
+version: 0.1.0
+license: "LicenseRef-IDEA-1.0"
+keywords:
+  - object detection
+  - confidence estimation
+  - calibration
+  - multimodal language models

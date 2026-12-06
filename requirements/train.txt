@@ -1,0 +1,7 @@
+deepspeed
+einops
+flash-attn==2.7.4.post1 ; sys_platform != "win32"
+mmengine
+torch==2.7.0
+torchvision==0.22.0
+ujson

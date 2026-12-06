@@ -1,0 +1,4 @@
+include README.md LICENSE NOTICE CITATION.cff
+recursive-include requirements *.txt
+recursive-include licenses *.txt
+recursive-include finetuning *.yaml *.jinja *.json

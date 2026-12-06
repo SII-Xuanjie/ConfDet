@@ -1,0 +1,31 @@
+ConfDet: Learning Reliable Confidence for MLLM-based Detection
+
+This work is developed at Shanghai Innovation Institute (上海创智学院),
+the first completing institution for this release.
+
+ConfDet modifies Rex-Omni for confidence-token training, confidence-aware
+reinforcement learning, inference, evaluation, and post-hoc calibration.
+ConfDet code and released Rex-Omni-derived weights are distributed for
+non-commercial research under the IDEA License 1.0 in LICENSE, except for
+third-party components that retain their own licenses below.
+
+Required upstream attribution (retained verbatim):
+"T  is licensed under the IDEA License 1.0, Copyright (c) IDEA. All Rights Reserved."
+Rex-Omni: https://github.com/IDEA-Research/Rex-Omni
+Base model: https://huggingface.co/IDEA-Research/Rex-Omni
+
+The adapted finetuning/verl code retains Apache-2.0 copyright headers from
+ByteDance, Hugging Face, Qwen, and other upstream contributors. Their
+original notices remain in the corresponding files. The full Apache-2.0
+license is included in licenses/Apache-2.0.txt.
+Upstream: https://github.com/volcengine/verl
+Modified components include score-aware datasets, rewards, training entry
+points, import paths, and model export integration.
+
+Dependencies installed separately retain their own licenses. Dataset images,
+annotations, third-party teacher weights, and training logs are not included.
+Their terms are not replaced by this repository's license.
+
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+Qwen-derived weights have been modified by ConfDet SFT and GRPO; tokenizer and
+configuration files have been adapted for confidence-token generation.
